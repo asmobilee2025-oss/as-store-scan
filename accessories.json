@@ -1,0 +1,1612 @@
+[
+  {
+    "title": "UAG Civilian 17, 17 Pro, 17 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 36,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "18.8"
+      },
+      "maxVariantPrice": {
+        "amount": "18.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 16, 16 plus, 16 Pro, 16 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 124,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Adapter 45W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 13,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "22.8"
+      },
+      "maxVariantPrice": {
+        "amount": "22.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 65W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 5,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "33.8"
+      },
+      "maxVariantPrice": {
+        "amount": "33.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 100W, 3 Port",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "60.0"
+      },
+      "maxVariantPrice": {
+        "amount": "60.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 140W, GaN with Display",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 14,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "78.8"
+      },
+      "maxVariantPrice": {
+        "amount": "78.8"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C to USB-C Cable 100W",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 128,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "5.8"
+      },
+      "maxVariantPrice": {
+        "amount": "17.0"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C Cable, 1m 140W",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 30,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.8"
+      },
+      "maxVariantPrice": {
+        "amount": "15.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Car Charger 67W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 5,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "25.0"
+      },
+      "maxVariantPrice": {
+        "amount": "25.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Car Charger 75W, Built-in Cable",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "35.0"
+      },
+      "maxVariantPrice": {
+        "amount": "35.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Power Bank 25,000mAh, 165W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "139.0"
+      },
+      "maxVariantPrice": {
+        "amount": "139.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Power Bank, 10,000mAh 65W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "119.0"
+      },
+      "maxVariantPrice": {
+        "amount": "119.0"
+      }
+    }
+  },
+  {
+    "title": "TELESIN Fun Shot Magnetic Grip 2",
+    "productType": "",
+    "vendor": "Telesin",
+    "totalInventory": 8,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "29.8"
+      },
+      "maxVariantPrice": {
+        "amount": "29.8"
+      }
+    }
+  },
+  {
+    "title": "Screen Protector for iPhone",
+    "productType": "screenProtector",
+    "vendor": "As store ",
+    "totalInventory": 2661,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "5.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "New Magic Keyboard with numeric",
+    "productType": "Keyboards",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "119.0"
+      },
+      "maxVariantPrice": {
+        "amount": "119.0"
+      }
+    }
+  },
+  {
+    "title": "Clear Case",
+    "productType": "cases",
+    "vendor": "As store ",
+    "totalInventory": 115,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "1.8"
+      },
+      "maxVariantPrice": {
+        "amount": "5.0"
+      }
+    }
+  },
+  {
+    "title": "CABLE",
+    "productType": "Cable",
+    "vendor": "As store",
+    "totalInventory": 393,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "1.8"
+      },
+      "maxVariantPrice": {
+        "amount": "1.8"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned head phone Sony 4th gen",
+    "productType": "headphones",
+    "vendor": "Sony",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "89.0"
+      },
+      "maxVariantPrice": {
+        "amount": "89.0"
+      }
+    }
+  },
+  {
+    "title": "apple pencil pro",
+    "productType": "other apple acc",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "79.0"
+      },
+      "maxVariantPrice": {
+        "amount": "79.0"
+      }
+    }
+  },
+  {
+    "title": "New magic mouse White",
+    "productType": "Mouse",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "90.0"
+      },
+      "maxVariantPrice": {
+        "amount": "90.0"
+      }
+    }
+  },
+  {
+    "title": "Magic Keyboard for iPads 11 inch",
+    "productType": "Keyboards",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "79.0"
+      },
+      "maxVariantPrice": {
+        "amount": "79.0"
+      }
+    }
+  },
+  {
+    "title": "dell screen",
+    "productType": "screens",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "79.0"
+      },
+      "maxVariantPrice": {
+        "amount": "79.0"
+      }
+    }
+  },
+  {
+    "title": "Gorilla Screen Protector",
+    "productType": "screenProtector",
+    "vendor": "As store ",
+    "totalInventory": 30,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Premium Tempered Glass Screen Protector",
+    "productType": "screenProtector",
+    "vendor": "As store",
+    "totalInventory": 193,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "4.8"
+      },
+      "maxVariantPrice": {
+        "amount": "4.8"
+      }
+    }
+  },
+  {
+    "title": "PULOKA MagSafe",
+    "productType": "screenProtector",
+    "vendor": "As store",
+    "totalInventory": 10,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Apple MFi Certified MagSafe Power Bank",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 4,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "29.8"
+      },
+      "maxVariantPrice": {
+        "amount": "29.8"
+      }
+    }
+  },
+  {
+    "title": "anker Screen Protector",
+    "productType": "screenProtector",
+    "vendor": "Anker",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "cable C-L  baseus",
+    "productType": "Cable",
+    "vendor": "Baseus",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "Leather bag",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 6,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.8"
+      },
+      "maxVariantPrice": {
+        "amount": "12.8"
+      }
+    }
+  },
+  {
+    "title": "IQOO BAG",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "22.8"
+      },
+      "maxVariantPrice": {
+        "amount": "22.8"
+      }
+    }
+  },
+  {
+    "title": "Anker 20W Adapter, USB-C",
+    "productType": "Bundle",
+    "vendor": "Anker",
+    "totalInventory": 26,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "18.0"
+      },
+      "maxVariantPrice": {
+        "amount": "18.0"
+      }
+    }
+  },
+  {
+    "title": "Soundcore R50i",
+    "productType": "",
+    "vendor": "Anker",
+    "totalInventory": 15,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "23.0"
+      },
+      "maxVariantPrice": {
+        "amount": "23.0"
+      }
+    }
+  },
+  {
+    "title": "Rimowa Cases",
+    "productType": "cases",
+    "vendor": "Apple",
+    "totalInventory": 129,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "25.0"
+      },
+      "maxVariantPrice": {
+        "amount": "36.0"
+      }
+    }
+  },
+  {
+    "title": "Soundcore P30i",
+    "productType": "",
+    "vendor": "Anker",
+    "totalInventory": 24,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "28.8"
+      },
+      "maxVariantPrice": {
+        "amount": "28.8"
+      }
+    }
+  },
+  {
+    "title": "Anker 20W Adapter",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 108,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder 13, 13 Pro, 13 Pro Max",
+    "productType": "",
+    "vendor": "UAG",
+    "totalInventory": 121,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "5.8"
+      },
+      "maxVariantPrice": {
+        "amount": "5.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder 12 Pro, 12 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 48,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "5.8"
+      },
+      "maxVariantPrice": {
+        "amount": "5.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 11, 11 Pro, 11 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 28,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 12, 12 Pro, 12 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 47,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 13, 13 Pro, 13 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 45,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 14, 14 plus, 14 Pro, 14 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 75,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Silicone 15, 15 plus, 15 Pro, 15 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 71,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "UAG Civilian 14 Pro, 14 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 22,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "14.8"
+      },
+      "maxVariantPrice": {
+        "amount": "14.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Civilian 15 Pro, 15 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 35,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "14.8"
+      },
+      "maxVariantPrice": {
+        "amount": "14.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Civilian 16 Pro, 16 Pro Max",
+    "productType": "cases",
+    "vendor": "UAG",
+    "totalInventory": 18,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "18.8"
+      },
+      "maxVariantPrice": {
+        "amount": "18.8"
+      }
+    }
+  },
+  {
+    "title": "Clear Case samsung ultra",
+    "productType": "cases",
+    "vendor": "As store ",
+    "totalInventory": 9,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "1.8"
+      },
+      "maxVariantPrice": {
+        "amount": "1.8"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned airpods pro 2 lightning White",
+    "productType": "AirPods",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "99.0"
+      },
+      "maxVariantPrice": {
+        "amount": "99.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned airpods pro 2 c-c White",
+    "productType": "AirPods",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "120.0"
+      },
+      "maxVariantPrice": {
+        "amount": "120.0"
+      }
+    }
+  },
+  {
+    "title": "airpods pro 2 c -like new",
+    "productType": "AirPods",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "135.0"
+      },
+      "maxVariantPrice": {
+        "amount": "135.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned AirPods 1 White",
+    "productType": "AirPods",
+    "vendor": "Apple",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "45.0"
+      },
+      "maxVariantPrice": {
+        "amount": "45.0"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C Cable, 240W white",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 26,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.8"
+      },
+      "maxVariantPrice": {
+        "amount": "15.8"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned Magic Keyboard with numeric",
+    "productType": "Keyboards",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "79.0"
+      },
+      "maxVariantPrice": {
+        "amount": "79.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned Magic keyboard Mini",
+    "productType": "Keyboards",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "60.0"
+      },
+      "maxVariantPrice": {
+        "amount": "60.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned magic mouse Black",
+    "productType": "Mouse",
+    "vendor": "Apple",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "70.0"
+      },
+      "maxVariantPrice": {
+        "amount": "70.0"
+      }
+    }
+  },
+  {
+    "title": "Like new magic mouse White",
+    "productType": "Mouse",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "75.0"
+      },
+      "maxVariantPrice": {
+        "amount": "75.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned magic mouse White",
+    "productType": "Mouse",
+    "vendor": "Apple",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "60.0"
+      },
+      "maxVariantPrice": {
+        "amount": "60.0"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C Cable, 60W white",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 28,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C - Lightning Cable,  white",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 17,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Anker USB-C to USB-C Cable, 6ft, 60W",
+    "productType": "Cable",
+    "vendor": "Anker",
+    "totalInventory": 22,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.8"
+      },
+      "maxVariantPrice": {
+        "amount": "10.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 30W EU",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 79,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "18.0"
+      },
+      "maxVariantPrice": {
+        "amount": "18.0"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 20W EU",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 54,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "ANKER C-L Cable",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 14,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "6 USB / 2500 W",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.0"
+      },
+      "maxVariantPrice": {
+        "amount": "10.0"
+      }
+    }
+  },
+  {
+    "title": "Led wireless",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "Head phone",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Car stand",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "6.0"
+      },
+      "maxVariantPrice": {
+        "amount": "6.0"
+      }
+    }
+  },
+  {
+    "title": "Speaker and microforn",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.0"
+      },
+      "maxVariantPrice": {
+        "amount": "10.0"
+      }
+    }
+  },
+  {
+    "title": "Car charger 15 w",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "6.0"
+      },
+      "maxVariantPrice": {
+        "amount": "6.0"
+      }
+    }
+  },
+  {
+    "title": "Car charger 60 w",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "Power bank 10k",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 6,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Car charger 2usb",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "Car charger 60 w",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.0"
+      },
+      "maxVariantPrice": {
+        "amount": "7.0"
+      }
+    }
+  },
+  {
+    "title": "Case air pro 2",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "6.0"
+      },
+      "maxVariantPrice": {
+        "amount": "6.0"
+      }
+    }
+  },
+  {
+    "title": "Car  charger 60 w",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "9.0"
+      },
+      "maxVariantPrice": {
+        "amount": "9.0"
+      }
+    }
+  },
+  {
+    "title": "Cable star link",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 6,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "Cable 2m",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "HDMI - TYPE C",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "MICROFON - TYPE C",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 4,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "fix phones",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "50.0"
+      },
+      "maxVariantPrice": {
+        "amount": "50.0"
+      }
+    }
+  },
+  {
+    "title": "Smart watch band",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "20.0"
+      },
+      "maxVariantPrice": {
+        "amount": "20.0"
+      }
+    }
+  },
+  {
+    "title": "Watch screen protectre",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "Watch band",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 9,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.0"
+      },
+      "maxVariantPrice": {
+        "amount": "8.0"
+      }
+    }
+  },
+  {
+    "title": "Chargers cable + adapter",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 12,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "15.0"
+      },
+      "maxVariantPrice": {
+        "amount": "15.0"
+      }
+    }
+  },
+  {
+    "title": "Earphone",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.0"
+      },
+      "maxVariantPrice": {
+        "amount": "10.0"
+      }
+    }
+  },
+  {
+    "title": "Mobile light",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "17.0"
+      },
+      "maxVariantPrice": {
+        "amount": "17.0"
+      }
+    }
+  },
+  {
+    "title": "Car wireless charger",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.0"
+      },
+      "maxVariantPrice": {
+        "amount": "10.0"
+      }
+    }
+  },
+  {
+    "title": "Magnetic bracket",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.0"
+      },
+      "maxVariantPrice": {
+        "amount": "7.0"
+      }
+    }
+  },
+  {
+    "title": "LIGHT CAMERA",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 2,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "17.0"
+      },
+      "maxVariantPrice": {
+        "amount": "17.0"
+      }
+    }
+  },
+  {
+    "title": "ALL CHARGER",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 4,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "10.0"
+      },
+      "maxVariantPrice": {
+        "amount": "10.0"
+      }
+    }
+  },
+  {
+    "title": "SMART WATCH CHARGER",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.0"
+      },
+      "maxVariantPrice": {
+        "amount": "12.0"
+      }
+    }
+  },
+  {
+    "title": "Display Dell",
+    "productType": "",
+    "vendor": "As store ",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "89.0"
+      },
+      "maxVariantPrice": {
+        "amount": "89.0"
+      }
+    }
+  },
+  {
+    "title": "Display Dell",
+    "productType": "",
+    "vendor": "As store",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "89.0"
+      },
+      "maxVariantPrice": {
+        "amount": "89.0"
+      }
+    }
+  },
+  {
+    "title": "little Gorilla Screen Protector",
+    "productType": "screenProtector",
+    "vendor": "As store",
+    "totalInventory": 459,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "8.8"
+      },
+      "maxVariantPrice": {
+        "amount": "8.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Nano Smart display Adapter 45W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 14,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "26.8"
+      },
+      "maxVariantPrice": {
+        "amount": "26.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Zolo Power Bank 20,000mAh",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 32,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "28.8"
+      },
+      "maxVariantPrice": {
+        "amount": "28.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Zolo Power Bank 10,000mAh",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 17,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "18.8"
+      },
+      "maxVariantPrice": {
+        "amount": "18.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Charger 30W US",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 76,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.8"
+      },
+      "maxVariantPrice": {
+        "amount": "12.8"
+      }
+    }
+  },
+  {
+    "title": "Anker Car Charger 30W",
+    "productType": "charger",
+    "vendor": "Anker",
+    "totalInventory": 42,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "12.8"
+      },
+      "maxVariantPrice": {
+        "amount": "12.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder 14 PRO",
+    "productType": "",
+    "vendor": "UAG",
+    "totalInventory": 4,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 14 Pro Max",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 15",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 3,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 15 Plus",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 8,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 15 Pro",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 15 Pro Max",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 16",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 5,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 16 Pro",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 4,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 16 Pro Max",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 17",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 1,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - iPhone 17 Pro",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - Samsung S24/S25 (Not ultra)",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 9,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - Samsung S24 Ultra",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "UAG Pathfinder - Samsung S25 Ultra",
+    "productType": "cases",
+    "vendor": "As store",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "7.8"
+      },
+      "maxVariantPrice": {
+        "amount": "7.8"
+      }
+    }
+  },
+  {
+    "title": "iPad (11th gen) · 128GB · Silver · 100% - HFVC25P727",
+    "productType": "iPads",
+    "vendor": "Apple",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "309.0"
+      },
+      "maxVariantPrice": {
+        "amount": "309.0"
+      }
+    }
+  },
+  {
+    "title": "iPad Pro 12.9\" (3rd gen) · 64GB · Silver · 87% - DLXXN0QHK7MC",
+    "productType": "iPads",
+    "vendor": "Apple",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "319.0"
+      },
+      "maxVariantPrice": {
+        "amount": "319.0"
+      }
+    }
+  },
+  {
+    "title": "Pre-owned AirPods 1 White",
+    "productType": "AirPods",
+    "vendor": "Apple",
+    "totalInventory": 0,
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "45.0"
+      },
+      "maxVariantPrice": {
+        "amount": "45.0"
+      }
+    }
+  }
+]
